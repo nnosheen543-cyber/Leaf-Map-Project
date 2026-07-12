@@ -64,7 +64,7 @@ Tree-Plantation-Mapping/
 
 ---
 ##Output:
-![Uploading image.png…]()
+<img width="635" height="434" alt="image" src="https://github.com/user-attachments/assets/1213e383-3bdd-49d5-bfbb-b4764b99ceb5" />
 
 ## Applications
 
