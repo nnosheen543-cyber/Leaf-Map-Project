@@ -63,6 +63,8 @@ Tree-Plantation-Mapping/
 5. Display the map (Jupyter Notebook) or export it to HTML if running as a Python script.
 
 ---
+##Output:
+<img width="908" height="571" alt="image" src="https://github.com/user-attachments/assets/47daf45e-1a20-46e9-af2e-c0ef45b6c246" />
 
 ## Applications
 
